@@ -91,7 +91,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 5.2** — minimal · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 5.2** — minimal · rubric 0.38.0 · scored 2026-12-16
 
 | Facet | Score |
 |---|---|
@@ -132,6 +132,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 3.1** — Health
 
